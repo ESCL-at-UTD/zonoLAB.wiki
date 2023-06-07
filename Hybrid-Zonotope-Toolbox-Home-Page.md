@@ -18,7 +18,21 @@ where:
 
 In this toolbox, hybrid zonotopes are represented using the class [hybZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40hybZono). Constrained zonotopes and zonotopes can be viewed as specific cases of hybrid zonotopes and are also represented using the classes [conZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40conZono) and [zono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40zono), respectively. All three classes inherit properties from the abstract superclass [abstractZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40abstractZono), which contains the properties and methods commonly used by [hybZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40hybZono), [conZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40conZono), and [zono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40zono).
 
+
 # Background 
+<!--
+%%% Need to decide on a license agreement and the details.
+The Hybrid Zonotope Toolbox is open source. You are free to use it for personal, academic, or commercial purposes. You can modify t
+-->
+
+# Getting Started
+
+# Cite
+
+Please cite the following publication if you publish work based on the Hybrid Zonotope Toolbox:
+
+* Trevor J. Bird, Herschel C. Pangborn, Neera Jain, Justin P. Koeln, [Hybrid zonotopes: A new set representation for reachability analysis of mixed logical dynamical systems](https://www.sciencedirect.com/science/article/pii/S0005109823002674), Automatica, Volume 154, 2023. ([preprint with full proofs](https://arxiv.org/pdf/2106.14831.pdf))
+
 
 <!--
 c + G_c \xi_c + G_b \xi_b \ | \ A_c \xi_c + A_b \xi_b = b, \ \|| \xi_c \||_\infty \leq 1, \xi_b \in \lbrace -1, 1 \rbrace^{n\_{g,b}} \rbrace $$
