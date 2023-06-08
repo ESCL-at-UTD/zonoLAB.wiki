@@ -1,7 +1,1 @@
-# Plotting
-
-
-## Settings
-
-The [plotOptions]
 
