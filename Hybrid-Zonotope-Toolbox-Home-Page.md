@@ -45,19 +45,6 @@ c + G_c \xi_c + G_b \xi_b \ | \ A_c \xi_c + A_b \xi_b = b, \ \|| \xi_c \||_\inft
 [[https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/blob/main/figure_conZono.png]]
 -->
 
-<!--
-```matlab
-rng(3) % 2 was the working example
-nG = 40; % 5 was the working example
-nC = 15; % 1 was the working example
-G = 2*rand(3,nG)-1;
-c = zeros(3,1);
-A = 2*rand(nC,nG)-1;
-b = 2*rand(nC,1)-1;
-obj = conZono(G,c,A,b);
-```
--->
-
 # License
 
 The Hybrid Zonotope Toolbox is distributed under the [GNU General Public License (GPL)](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox/blob/main/LICENSE). The paper provided above must be referenced when the Hybrid Zonotope Toolbox is used in published work. This Toolbox is distributed without any warranty and, therefore, the user is responsible for assessing the correctness of the software.
