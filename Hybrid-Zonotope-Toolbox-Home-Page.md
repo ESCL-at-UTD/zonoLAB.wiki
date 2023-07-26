@@ -57,3 +57,7 @@ b = 2*rand(nC,1)-1;
 obj = conZono(G,c,A,b);
 ```
 -->
+
+# License
+
+The Hybrid Zonotope Toolbox is distributed under the [GNU General Public License (GPL)](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox/blob/main/LICENSE). The paper provided above must be referenced when the Hybrid Zonotope Toolbox is used in published work. This Toolbox is distributed without any warranty and, therefore, the user is responsible for assessing the correctness of the software.
