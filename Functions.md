@@ -1,5 +1,5 @@
 | Method        | Description  | hybZono        | conZono  | zono  |
-| ------------- |:-------------| :-------------:| :-------------:|:-------------:|
+| ------------- |-------------| :-------------:| :-------------:|:-------------:|
 | and      | generalized intersection | O(n) | O(n) | O(n) |
 | cartProd | Cartesian product | O(n) | O(n) | O(n) |
 | halfspaceIntersection | intersection with $H x \leq f$ | O(n) | O(n) | O(n) |
