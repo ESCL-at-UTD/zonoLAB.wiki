@@ -1,3 +1,5 @@
+This table is just an incomplete example and the entries are not correct.
+
 | Method        | Description  | hybZono        | conZono  | zono  |
 | ------------- |-------------| :-------------:| :-------------:|:-------------:|
 | and      | generalized intersection | O(n) | O(n) | O(n) |
