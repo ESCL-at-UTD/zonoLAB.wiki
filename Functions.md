@@ -19,4 +19,4 @@ Option 1:
 Option 2:
 | Operation | Mathematically | Method | Scalability | Limitations |
 | ------------- |-------------| -------------| -------------|-------------|
-Generalized intersection | \mathcal{Z} \cup_R \mathcal{Y} | and | O(n) | - |
+Generalized intersection | $\mathcal{Z} \cap_R \mathcal{Y}$ | and | O(n) | - |
