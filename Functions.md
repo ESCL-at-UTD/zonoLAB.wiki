@@ -14,7 +14,9 @@ Option 1:
 | convexHull| convex hull of two sets | O(n) | O(n) | O(n) |
 | pontryaginDiff| Pontryagin difference of two sets | O(n) | O(n) | O(n) |
 | complement| bounded complement of a set | O(n) | O(n) | O(n) |
+
+
 Option 2:
 | Operation | Mathematically | Method | Scalability | Limitations |
 | ------------- |-------------| -------------| -------------|-------------|
-
+Generalized intersection | \mathcal{Z} \cup_R \mathcal{Y} | and | O(n) | - |
