@@ -1,5 +1,6 @@
 This table is just an incomplete example and the entries are not correct.
 # Arithmetic
+Option 1:
 | Method        | Description  | hybZono        | conZono  | zono  |
 | ------------- |-------------| :-------------:| :-------------:|:-------------:|
 | and      | generalized intersection | O(n) | O(n) | O(n) |
@@ -13,3 +14,7 @@ This table is just an incomplete example and the entries are not correct.
 | convexHull| convex hull of two sets | O(n) | O(n) | O(n) |
 | pontryaginDiff| Pontryagin difference of two sets | O(n) | O(n) | O(n) |
 | complement| bounded complement of a set | O(n) | O(n) | O(n) |
+Option 2:
+| Operation | Mathematically | Method | Scalability | Limitations |
+| ------------- |-------------| -------------| -------------|-------------|
+
