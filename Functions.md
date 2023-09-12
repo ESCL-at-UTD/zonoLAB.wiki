@@ -19,4 +19,7 @@ Option 1:
 Option 2:
 | Operation | Mathematically | Method | Scalability | Limitations |
 | ------------- |-------------| -------------| -------------|-------------|
-Generalized intersection | $\mathcal{Z} \cap_R \mathcal{Y}$ | ```matlab and ``` | O(n) | - |
+Generalized intersection | $\mathcal{Z} \cap_R \mathcal{Y}$ | ```and``` | O(n) | - |
+Cartesian product | $\mathcal{Z} \times \mathcal{Y}$ | ```cartProd``` | O(n) | - |
+Intersection with halfspace(s) | $\mathcal{Z} \cap_R \left{x \mid H x \leq f\right}$ | ```halfspaceIntersection ``` | O(n) | - |
+
