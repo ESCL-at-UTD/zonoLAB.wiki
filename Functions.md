@@ -2,7 +2,7 @@ This table is just an incomplete example and the entries are not correct.
 # Arithmetic
 | Operation | Mathematically | Method | Scalability | Limitations |
 | ------------- |-------------| -------------| -------------|-------------|
-Generalized intersection | $\mathcal{Z} \cap_R \mathcal{Y}$ | ```and``` or ```&``` | O(n) | - |
+Generalized intersection | $\mathcal{Z} \cap_R \mathcal{Y}$ | ```and``` or ```&``` | $\mathcal{O}(n_g)$ | - |
 Cartesian product | $\mathcal{Z} \times \mathcal{Y}$ | ```cartProd``` | O(n) | - |
 Intersection with halfspace(s) | $\mathcal{Z} \cap_R \lbrace x \mid H x \leq f \rbrace$ | ```halfspaceIntersection ``` | O(n) | - |
 Linear mapping | $R \mathcal{Z} $ | ```mtimes ``` or ```*``` | O(n) | - |
