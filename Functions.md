@@ -1,18 +1,20 @@
 This table is just an incomplete example and the entries are not correct.
 # Arithmetic
-| Operation | Mathematically | Method | Scalability | Limitations |
-| ------------- |-------------| -------------| -------------|-------------|
-Generalized intersection | $\mathcal{Z} \cap_R \mathcal{Y}$ | ```and``` or ```&``` | $\mathcal{O}(m n n_g)$ | - |
-Cartesian product | $\mathcal{Z} \times \mathcal{Y}$ | ```cartProd``` | $\mathcal{O}(1)$ | - |
-Intersection with halfspace(s) | $\mathcal{Z} \cap_R \lbrace x \mid H x \leq f \rbrace$ | ```halfspaceIntersection ``` | $\mathcal{O}(n_H m n n_g)$ | - |
-Linear mapping | $R \mathcal{Z} $ | ```mtimes ``` or ```*``` | $\mathcal{O}(m n n_g)$ | - |
-Minkowski sum | $\mathcal{Z} \oplus \mathcal{Y}$  | ```plus``` or ```+``` |  $\mathcal{O}(n)$  | - |
-Projection onto subset of dimensions | $\Pi_d \mathcal{Z}$  | ```projection``` | $\mathcal{O}(1)$ | - |
-One-step reach set for MLD system | $\mathcal{R}\_k \rightarrow \mathcal{R}\_{k+1} $  | ```stepMLD``` | O(n) | - |
-Union | $\mathcal{Z} \cup \mathcal{Y} $ | ```union``` | O(n) | - |
-Convex hull | $\text{CH}(\mathcal{Z} \cup \mathcal{Y}) $ | ```convexHull``` | O(n) | - |
-Pontryagin difference | $\mathcal{Z} \ominus \mathcal{Y}$ | ```pontryaginDiff``` | O(n) | - |
-Complement | $\mathcal{Z}^C $ | ```complement``` | O(n) | - |
+| Operation | Mathematically | Method | Scalability |
+| ------------- |-------------| -------------| -------------|
+Generalized intersection | $\mathcal{Z} \cap_R \mathcal{Y}$ | ```and``` or ```&``` | $\mathcal{O}(m n n_g)$ |
+Cartesian product | $\mathcal{Z} \times \mathcal{Y}$ | ```cartProd``` | $\mathcal{O}(1)$ |
+Intersection with halfspace(s) | $\mathcal{Z} \cap_R \lbrace x \mid H x \leq f \rbrace$ | ```halfspaceIntersection ``` | $\mathcal{O}(n_H m n n_g)$ |
+Linear mapping | $R \mathcal{Z} $ | ```mtimes ``` or ```*``` | $\mathcal{O}(m n n_g)$ | 
+Minkowski sum | $\mathcal{Z} \oplus \mathcal{Y}$  | ```plus``` or ```+``` |  $\mathcal{O}(n)$  |
+Projection onto subset of dimensions | $\Pi_d \mathcal{Z}$  | ```projection``` | $\mathcal{O}(1)$ |
+One-step reach set for MLD system | $\mathcal{R}\_k \rightarrow \mathcal{R}\_{k+1} $  | ```stepMLD``` | O(n) |
+Union | $\mathcal{Z} \cup \mathcal{Y} $ | ```union``` | O(n) |
+Convex hull<sup>1</sup> | $\text{CH}(\mathcal{Z} \cup \mathcal{Y}) $ | ```convexHull``` | O(n) |
+Pontryagin difference | $\mathcal{Z} \ominus \mathcal{Y}$ | ```pontryaginDiff``` | O(n) |
+Complement | $\mathcal{Z}^C $ | ```complement``` | O(n) |
+
+<sup>1</sup> For ```zono``` and ```conZono``` objects only.
 
 Note: Computational complexity assumes sets in $n$-dimensions and $n_g$ generators (where $n_g \leftarrow n_g + n_b$ for hybrid zonotopes) and matrix $R \in \mathbb{R}^{m \times n}$.
 
