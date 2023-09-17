@@ -8,11 +8,11 @@ Intersection with halfspace(s) | $\mathcal{Z} \cap_R \lbrace x \mid H x \leq f \
 Linear mapping | $R \mathcal{Z} $ | ```mtimes ``` or ```*``` | $\mathcal{O}(m n n_g)$ | 
 Minkowski sum | $\mathcal{Z} \oplus \mathcal{Y}$  | ```plus``` or ```+``` |  $\mathcal{O}(n)$  |
 Projection onto subset of dimensions | $\Pi_d \mathcal{Z}$  | ```projection``` | $\mathcal{O}(1)$ |
-One-step reach set for MLD system | $\mathcal{R}\_k \rightarrow \mathcal{R}\_{k+1} $  | ```stepMLD``` | O(n) |
-Union | $\mathcal{Z} \cup \mathcal{Y} $ | ```union``` | O(n) |
-Convex hull<sup>1</sup> | $\text{CH}(\mathcal{Z} \cup \mathcal{Y}) $ | ```convexHull``` | O(n) |
-Pontryagin difference | $\mathcal{Z} \ominus \mathcal{Y}$ | ```pontryaginDiff``` | O(n) |
-Complement | $\mathcal{Z}^C $ | ```complement``` | O(n) |
+One-step reach set for MLD system | $\mathcal{R}\_k \rightarrow \mathcal{R}\_{k+1} $  | ```stepMLD``` | O(?) |
+Union | $\mathcal{Z} \cup \mathcal{Y} $ | ```union``` | O(?) |
+Convex hull<sup>1</sup> | $\text{CH}(\mathcal{Z} \cup \mathcal{Y}) $ | ```convexHull``` | O(?) |
+Pontryagin difference | $\mathcal{Z} \ominus \mathcal{Y}$ | ```pontryaginDiff``` | O(?) |
+Complement | $\mathcal{Z}^C $ | ```complement``` | O(?) |
 
 <sup>1</sup> For ```zono``` and ```conZono``` objects only.
 
