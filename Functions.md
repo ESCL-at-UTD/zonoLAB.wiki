@@ -12,7 +12,9 @@ Pontryagin difference<sup>2</sup> | $\mathcal{Z} \ominus \mathcal{Y}$ | ```pontr
 Projection onto subset of dimensions | $\Pi_d \mathcal{Z}$  | ```projection``` | $\mathcal{O}(1)$ |
 One-step reach set for MLD system | $\mathcal{R}\_k \rightarrow \mathcal{R}\_{k+1} $  | ```stepMLD``` | O(?) |
 Union | $\mathcal{Z} \cup \mathcal{Y} $ | ```union``` | O(?) |
+<!--
 Complement | $\mathcal{Z}^C $ | ```complement``` | O(?) |
+-->
 
 <sup>1</sup> For ```zono``` and ```conZono``` objects only. 
 
