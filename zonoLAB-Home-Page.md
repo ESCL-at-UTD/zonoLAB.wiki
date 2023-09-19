@@ -2,7 +2,7 @@ This is a work in progress. Please check back in September 2023 for a more compl
 
 # Introduction
 
-The Hybrid Zonotope Toolbox is a MATLAB-based software package for generating, manipulating, and analyzing _hybrid zonotopes_, a set representation that is equivalent to the union of $2^N$ constrained zonotopes (i.e. convex polytopes). Hybrid zonotopes are represented in _Hybrid Constrained Generator-representation_ (HCG-rep), with the shorthand notation $\mathcal{Z}_h = \langle G^c,G^b,c,A^c,A^b,b\rangle\subset\mathbb{R}^n$, such that 
+The zonoLAB toolbox is a MATLAB-based software package for generating, manipulating, and analyzing _hybrid zonotopes_, a set representation that is equivalent to the union of $2^N$ constrained zonotopes (i.e. convex polytopes). Hybrid zonotopes are represented in _Hybrid Constrained Generator-representation_ (HCG-rep), with the shorthand notation $\mathcal{Z}_h = \langle G^c,G^b,c,A^c,A^b,b\rangle\subset\mathbb{R}^n$, such that 
 
 $$\mathcal{Z}_h = \lbrace z = \left[G^c \ G^b\right] \begin{bmatrix}\xi^c \atop\xi^b \end{bmatrix}  + c \ | \ \begin{bmatrix}\xi^c \atop\xi^b \end{bmatrix} \in \mathcal{B}\_{\infty}^{n\_{g}} \times \lbrace -1,1\rbrace^{n\_{b}}, \ \left[A^c \ A^b\right] \begin{bmatrix}\xi^c \atop\xi^b \end{bmatrix}  = b \rbrace, $$
 
