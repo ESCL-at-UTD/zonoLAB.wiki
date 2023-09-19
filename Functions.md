@@ -4,7 +4,7 @@ This table is just an incomplete example and the entries are not correct.
 | ------------- |-------------| -------------| -------------|
 Generalized intersection | $\mathcal{Z} \cap_R \mathcal{Y}$ | ```and``` or ```&``` | $\mathcal{O}(m n n_g)$ |
 Cartesian product | $\mathcal{Z} \times \mathcal{Y}$ | ```cartProd``` | $\mathcal{O}(1)$ |
-Convex hull<sup>1</sup> | $\text{CH}(\mathcal{Z} \cup \mathcal{Y}) $ | ```convexHull``` | O(?) |
+Convex hull<sup>1</sup> | $\text{CH}(\mathcal{Z} \cup \mathcal{Y}) $ | ```convexHull``` | $\mathcal{O}(n_g)$  |
 Intersection with halfspace(s) | $\mathcal{Z} \cap_R \lbrace x \mid H x \leq f \rbrace$ | ```halfspaceIntersection ``` | $\mathcal{O}(n_H m n n_g)$ |
 Linear mapping | $R \mathcal{Z} $ | ```mtimes ``` or ```*``` | $\mathcal{O}(m n n_g)$ | 
 Minkowski sum | $\mathcal{Z} \oplus \mathcal{Y}$  | ```plus``` or ```+``` |  $\mathcal{O}(n)$  |
