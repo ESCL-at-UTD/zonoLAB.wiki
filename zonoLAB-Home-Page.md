@@ -18,21 +18,21 @@ where:
 * $A\_b \in \mathbb{R}^{n\_c \times n\_b}$ is the binary factor constraint coefficient  matrix, and 
 * $b \in \mathbb{R}^{n\_c}$ is the constraint offset vector.
 
-In this toolbox, hybrid zonotopes are represented using the class [hybZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40hybZono). Constrained zonotopes and zonotopes can be viewed as specific cases of hybrid zonotopes and are also represented using the classes [conZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40conZono) and [zono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40zono), respectively. All three classes inherit properties from the abstract superclass [abstractZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40abstractZono), which contains the properties and methods commonly used by [hybZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40hybZono), [conZono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40conZono), and [zono](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/tree/main/%40zono).
+In this toolbox, hybrid zonotopes are represented using the class [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono). Constrained zonotopes and zonotopes can be viewed as specific cases of hybrid zonotopes and are also represented using the classes [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono) and [zono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40zono), respectively. All three classes inherit properties from the abstract superclass [abstractZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40abstractZono), which contains the properties and methods commonly used by [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono), [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono), and [zono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40zono).
 
 
 # Background 
 <!--
 %%% Need to decide on a license agreement and the details.
-The Hybrid Zonotope Toolbox is open source. You are free to use it for personal, academic, or commercial purposes. You can modify t
+The zonoLab toolbox is open source. You are free to use it for personal, academic, or commercial purposes. You can modify t
 -->
 
 # Getting Started
-The Hybrid Zonotope Toolbox does not require installation beyond [adding the folder and subfolders to the path in MATLAB](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html).
+The zonoLab toolbox does not require installation beyond [adding the folder and subfolders to the path in MATLAB](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html).
 
 # Cite
 
-Please cite the following publication if you publish work based on the Hybrid Zonotope Toolbox:
+Please cite the following publication if you publish work based on zonoLab:
 
 * Trevor J. Bird, Herschel C. Pangborn, Neera Jain, Justin P. Koeln, [Hybrid zonotopes: A new set representation for reachability analysis of mixed logical dynamical systems](https://www.sciencedirect.com/science/article/pii/S0005109823002674), Automatica, Volume 154, 2023. ([preprint with full proofs](https://arxiv.org/pdf/2106.14831.pdf))
 
@@ -47,4 +47,4 @@ c + G_c \xi_c + G_b \xi_b \ | \ A_c \xi_c + A_b \xi_b = b, \ \|| \xi_c \||_\inft
 
 # License
 
-The Hybrid Zonotope Toolbox is distributed under the [GNU General Public License (GPL)](https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox/blob/main/LICENSE). The paper provided above must be referenced when the Hybrid Zonotope Toolbox is used in published work. This Toolbox is distributed without any warranty and, therefore, the user is responsible for assessing the correctness of the software.
+The zonoLab toolbox is distributed under the [GNU General Public License (GPL)](https://github.com/ESCL-at-UTD/zonoLab/blob/main/LICENSE). The paper provided above must be referenced when zonoLab is used in published work. This toolbox is distributed without any warranty and, therefore, the user is responsible for assessing the correctness of the software.
