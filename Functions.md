@@ -8,7 +8,7 @@ Convex hull<sup>1</sup> | $\text{CH}(\mathcal{Z} \cup \mathcal{Y}) $ | ```convex
 Intersection with halfspace(s) | $\mathcal{Z} \cap_R \lbrace x \mid H x \leq f \rbrace$ | ```halfspaceIntersection ``` | $\mathcal{O}(n_H m n n_g)$ |
 Linear mapping | $R \mathcal{Z} $ | ```mtimes ``` or ```*``` | $\mathcal{O}(m n n_g)$ | 
 Minkowski sum | $\mathcal{Z} \oplus \mathcal{Y}$  | ```plus``` or ```+``` |  $\mathcal{O}(n)$  |
-Pontryagin difference<sup>2</sup> | $\mathcal{Z} \ominus \mathcal{Y}$ | ```pontryDiff``` | $\mathcal{O}(2^{n_g) n^2 n_g$ |
+Pontryagin difference<sup>2</sup> | $\mathcal{Z} \ominus \mathcal{Y}$ | ```pontryDiff``` | $\mathcal{O}(2^{n_g} n^2 n_g$ |
 Projection onto subset of dimensions | $\Pi_d \mathcal{Z}$  | ```projection``` | $\mathcal{O}(1)$ |
 One-step reach set for MLD system | $\mathcal{R}\_k \rightarrow \mathcal{R}\_{k+1} $  | ```stepMLD``` | O(?) |
 Union | $\mathcal{Z} \cup \mathcal{Y} $ | ```union``` | O(?) |
