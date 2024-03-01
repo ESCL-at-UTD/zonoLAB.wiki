@@ -10,8 +10,8 @@ Linear mapping | $R \mathcal{Z} $ | ```mtimes ``` or ```*``` | $\mathcal{O}(m n 
 Minkowski sum | $\mathcal{Z} \oplus \mathcal{Y}$  | ```plus``` or ```+``` |  $\mathcal{O}(n)$  |
 Pontryagin difference<sup>2</sup> | $\mathcal{Z} \ominus \mathcal{Y}$ | ```pontryDiff``` | $\mathcal{O}(2^{n_g} n^2 n_g$ |
 Projection onto subset of dimensions | $\Pi_d \mathcal{Z}$  | ```projection``` | $\mathcal{O}(1)$ |
-One-step reach set for MLD system | $\mathcal{R}\_k \rightarrow \mathcal{R}\_{k+1} $  | ```stepMLD``` | O(?) |
-Union | $\mathcal{Z} \cup \mathcal{Y} $ | ```union``` | O(?) |
+One-step reach set for MLD system | $\mathcal{R}\_k \rightarrow \mathcal{R}\_{k+1} $  | ```stepMLD``` | $\mathcal{O}(n^3_g)$ |
+Union | $\mathcal{Z} \cup \mathcal{Y} $ | ```union``` | $\mathcal{O}(n_g)$ |
 <!--
 Complement | $\mathcal{Z}^C $ | ```complement``` | O(?) |
 -->
