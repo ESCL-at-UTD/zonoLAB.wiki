@@ -32,6 +32,10 @@ The zonoLab toolbox is open source. You are free to use it for personal, academi
 # Getting Started
 The zonoLab toolbox does not require installation beyond [adding the folder and subfolders to the path in MATLAB](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html). Running [zonoLab_Install](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/zonoLab_Install.m) will automatically add all necessary folders to your MATLAB path. Additionally, it is highly recommended that Gurobi is installed and added to your MATLAB path. Information on installing Gurobi, including details on free license for academic use, can be found on the [Getting Started with Gurobi Optimizer page](https://support.gurobi.com/hc/en-us/articles/14799677517585-Getting-Started-with-Gurobi-Optimizer).
 
+# License
+
+The zonoLab toolbox is distributed under the [GNU General Public License (GPL)](https://github.com/ESCL-at-UTD/zonoLab/blob/main/LICENSE). The paper provided above must be referenced when zonoLab is used in published work. This toolbox is distributed without any warranty and, therefore, the user is responsible for assessing the correctness of the software.
+
 # Cite
 
 Please cite the following publication if you publish work based on the zonoLab toolbox:
@@ -54,6 +58,4 @@ c + G_c \xi_c + G_b \xi_b \ | \ A_c \xi_c + A_b \xi_b = b, \ \|| \xi_c \||_\inft
 [[https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/blob/main/figure_conZono.png]]
 -->
 
-# License
 
-The zonoLab toolbox is distributed under the [GNU General Public License (GPL)](https://github.com/ESCL-at-UTD/zonoLab/blob/main/LICENSE). The paper provided above must be referenced when zonoLab is used in published work. This toolbox is distributed without any warranty and, therefore, the user is responsible for assessing the correctness of the software.
