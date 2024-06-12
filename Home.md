@@ -34,7 +34,11 @@ The zonoLab toolbox does not require installation beyond [adding the folder and 
 
 # Cite
 
-Please cite the following publication if you publish work based on zonoLab:
+Please cite the following publication if you publish work based on the zonoLab toolbox:
+
+* Justin P. Koeln, Trevor J. Bird, Jacob Siefert, Justin Ruths, Herschel C. Pangborn, Neera Jain, [zonoLAB: A MATLAB toolbox for set-based control systems analysis using hybrid zonotopes](https://arxiv.org/abs/2310.15426), arXiv.2310.15426v2, 2024.
+
+For general background on hybrid zonotopes, refer to the following publication:
 
 * Trevor J. Bird, Herschel C. Pangborn, Neera Jain, Justin P. Koeln, [Hybrid zonotopes: A new set representation for reachability analysis of mixed logical dynamical systems](https://www.sciencedirect.com/science/article/pii/S0005109823002674), Automatica, Volume 154, 2023. ([preprint with full proofs](https://arxiv.org/pdf/2106.14831.pdf))
 
