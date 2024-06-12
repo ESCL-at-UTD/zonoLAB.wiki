@@ -46,7 +46,9 @@ For general background on hybrid zonotopes, refer to the following publication:
 
 * Trevor J. Bird, Herschel C. Pangborn, Neera Jain, Justin P. Koeln, [Hybrid zonotopes: A new set representation for reachability analysis of mixed logical dynamical systems](https://www.sciencedirect.com/science/article/pii/S0005109823002674), Automatica, Volume 154, 2023. ([preprint with full proofs](https://arxiv.org/pdf/2106.14831.pdf))
 
-Additional information on the hybrid zonotopes and applications can be found in the following publications:
+# Additional References
+
+More information on the hybrid zonotopes and applications can be found in the following publications:
 
 * Jacob A. Siefert, Trevor J. Bird, Andrew F. Thompson, Jonah J. Glunt, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Reachability Analysis Using Hybrid Zonotopes and Functional Decomposition](https://arxiv.org/abs/2304.06827), arXiv:2304.06827v2, 2024.
 
