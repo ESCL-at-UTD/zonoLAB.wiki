@@ -42,6 +42,9 @@ For general background on hybrid zonotopes, refer to the following publication:
 
 * Trevor J. Bird, Herschel C. Pangborn, Neera Jain, Justin P. Koeln, [Hybrid zonotopes: A new set representation for reachability analysis of mixed logical dynamical systems](https://www.sciencedirect.com/science/article/pii/S0005109823002674), Automatica, Volume 154, 2023. ([preprint with full proofs](https://arxiv.org/pdf/2106.14831.pdf))
 
+Additional information on the hybrid zonotopes and applications can be found in the following publications:
+
+* Joshua Ortiz, Alyssa Velluci, Justin Koeln, Justin Ruths, [Hybrid Zonotopes Exactly Represent ReLU Neural Networks](https://ieeexplore.ieee.org/abstract/document/10383944), IEEE Conference on Decision and Control, 2023.
 
 <!--
 c + G_c \xi_c + G_b \xi_b \ | \ A_c \xi_c + A_b \xi_b = b, \ \|| \xi_c \||_\infty \leq 1, \xi_b \in \lbrace -1, 1 \rbrace^{n\_{g,b}} \rbrace $$
