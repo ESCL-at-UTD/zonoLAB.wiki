@@ -28,6 +28,22 @@ The zonoLab toolbox does not require installation beyond [adding the folder and 
 
 # Getting Started
 
+The following code can be used to create and plot your first hybrid zonotope. 
+
+```matlab
+Gc = [3 -3 1; 2 1 -2];          % Continuous generator matrix
+Gb = [6 -6 2; 4 2 -4];          % Binary generator matrix
+c = [0;0];                      % Center
+Ac = [1 1 1];                   % Continuous constraint matrix
+Ab = [1 1 1];                   % Binary constraint matrix
+b = 1;                          % Constraint offset vector
+Zh = hybZono(Gc,Gb,c,Ac,Ab,b);  % Creates a hybrid zonotope
+
+figure;
+plot(Zh,'b',0.1)                % Plots hybrid zonotope in transparent blue
+```
+
+
 # License
 
 The zonoLab toolbox is distributed under the [GNU General Public License (GPL)](https://github.com/ESCL-at-UTD/zonoLab/blob/main/LICENSE). The paper provided above must be referenced when zonoLab is used in published work. This toolbox is distributed without any warranty and, therefore, the user is responsible for assessing the correctness of the software.
