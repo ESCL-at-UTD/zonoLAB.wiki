@@ -23,14 +23,10 @@ where:
 In this toolbox, hybrid zonotopes are represented using the class [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono). Constrained zonotopes and zonotopes can be viewed as specific cases of hybrid zonotopes and are also represented using the classes [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono) and [zono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40zono), respectively. All three classes inherit properties from the abstract superclass [abstractZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40abstractZono), which contains the properties and methods commonly used by [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono), [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono), and [zono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40zono).
 
 
-# Background 
-<!--
-%%% Need to decide on a license agreement and the details.
-The zonoLab toolbox is open source. You are free to use it for personal, academic, or commercial purposes. You can modify t
--->
+# Installation
+The zonoLab toolbox does not require installation beyond [adding the folder and subfolders to the path in MATLAB](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html). Running [zonoLab_Install](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/zonoLab_Install.m) will automatically add all necessary folders to your MATLAB path. Additionally, it is highly recommended that Gurobi is installed and added to your MATLAB path. Information on installing Gurobi, including details on free license for academic use, can be found on the [Getting Started with Gurobi Optimizer page](https://support.gurobi.com/hc/en-us/articles/14799677517585-Getting-Started-with-Gurobi-Optimizer).
 
 # Getting Started
-The zonoLab toolbox does not require installation beyond [adding the folder and subfolders to the path in MATLAB](https://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html). Running [zonoLab_Install](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/zonoLab_Install.m) will automatically add all necessary folders to your MATLAB path. Additionally, it is highly recommended that Gurobi is installed and added to your MATLAB path. Information on installing Gurobi, including details on free license for academic use, can be found on the [Getting Started with Gurobi Optimizer page](https://support.gurobi.com/hc/en-us/articles/14799677517585-Getting-Started-with-Gurobi-Optimizer).
 
 # License
 
