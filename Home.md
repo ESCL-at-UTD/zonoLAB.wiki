@@ -60,10 +60,7 @@ More information on the hybrid zonotopes and applications can be found in the fo
 
 * Trevor J. Bird, Neera Jain, [Unions and Complements of Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9638970), IEEE Control Systems Letters, 2021.
 
-<!--
-c + G_c \xi_c + G_b \xi_b \ | \ A_c \xi_c + A_b \xi_b = b, \ \|| \xi_c \||_\infty \leq 1, \xi_b \in \lbrace -1, 1 \rbrace^{n\_{g,b}} \rbrace $$
--->
-
+[[https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/blob/main/figure_conZono.png]]
 <!--
 [[https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/blob/main/figure_conZono.png]]
 -->
