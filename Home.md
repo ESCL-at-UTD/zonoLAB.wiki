@@ -48,7 +48,19 @@ For general background on hybrid zonotopes, refer to the following publication:
 
 Additional information on the hybrid zonotopes and applications can be found in the following publications:
 
+* Jacob A. Siefert, Trevor J. Bird, Andrew F. Thompson, Jonah J. Glunt, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Reachability Analysis Using Hybrid Zonotopes and Functional Decomposition](https://arxiv.org/abs/2304.06827), arXiv:2304.06827v2, 2024.
+
 * Joshua Ortiz, Alyssa Velluci, Justin Koeln, Justin Ruths, [Hybrid Zonotopes Exactly Represent ReLU Neural Networks](https://ieeexplore.ieee.org/abstract/document/10383944), IEEE Conference on Decision and Control, 2023.
+
+* Jacob A. Siefert, Andrew F. Thompson, Jonah J. Glunt, Herschel C. Pangborn, [Set-Valued State Estimation for Nonlinear Systems Using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/10383789), IEEE Conference on Decision and Control, 2023.
+
+* Jacob A. Siefert, Trevor J. Bird, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Successor Sets of Discrete-time Nonlinear Systems Using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/10156300), American Control Conference, 2023.
+
+* Jacob A. Siefert, Trevor J. Bird, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Robust Successor and Precursor Sets of Hybrid Systems using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9815835), IEEE Control Systems Letters, 2022.
+
+* Trevor J. Bird, Neera Jain, Herschel C. Pangborn, Justin P. Koeln, [Set-Based Reachability and the Explicit Solution of Linear MPC using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9867853), American Control Conference, 2022.
+
+* Trevor J. Bird, Neera Jain, [Unions and Complements of Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9638970), IEEE Control Systems Letters, 2021.
 
 <!--
 c + G_c \xi_c + G_b \xi_b \ | \ A_c \xi_c + A_b \xi_b = b, \ \|| \xi_c \||_\infty \leq 1, \xi_b \in \lbrace -1, 1 \rbrace^{n\_{g,b}} \rbrace $$
