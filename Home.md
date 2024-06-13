@@ -97,8 +97,9 @@ More information on the hybrid zonotopes and applications can be found in the fo
 
 * Trevor J. Bird, Neera Jain, [Unions and Complements of Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9638970), IEEE Control Systems Letters, 2021.
 
-<!--
-[[https://github.com/ESCL-at-UTD/Hybrid_Zonotope_Toolbox_alpha/blob/main/figure_conZono.png]]
--->
+Dissertations:
 
+* Jacob A. Siefert, [Reachability Analysis of Nonlinear and Hybrid Systems Using Hybrid Zonotopes and Graphs of Functions](https://etda.libraries.psu.edu/catalog/30361jas7031), Mechanical Engineering (PhD), Penn State University, 2023.
+
+* Trevor J. Bird, [Hybrid Zonotopes: A Mixed-Integer Set Representation for the Analysis of Hybrid Systems](https://hammer.purdue.edu/articles/thesis/Hybrid_Zonotopes_A_Mixed-Integer_Set_Representation_for_the_Analysis_of_Hybrid_Systems/21225332), Mechanical Engineering (PhD), Purdue University, 2022.
 
