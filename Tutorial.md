@@ -84,7 +84,7 @@ Note that ```nGc``` and ```nGb``` properties denote the number of continuous and
 
 # Set Operations
 
-The [abstractZono](https://github.com/ESCL-at-UTD/zonoLAB/tree/main/%40abstractZono) class is an abstract superclass for [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono), [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono), and [zono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40zono) that enables many operations to be performed regardless of the type of zonotopic set. Here are some examples of how to compute linear mappings, Minkowski sums, and generalized intersections based on the sets defined above.
+The [abstractZono](https://github.com/ESCL-at-UTD/zonoLAB/tree/main/%40abstractZono) class is an abstract superclass for [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono), [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono), and [zono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40zono) that enables many operations to be performed regardless of the type of zonotopic set. For more information, please see the [complete list of functions](https://github.com/ESCL-at-UTD/zonoLab/wiki/Functions). Here are some examples of how to compute linear mappings, Minkowski sums, and generalized intersections based on the sets defined above.
 
 <table>
   <thead>
