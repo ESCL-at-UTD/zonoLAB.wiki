@@ -62,7 +62,7 @@ Creating a hybrid zonotope:
 
 ```matlab
 Gc = [1 0 1;0 1 1];          % Continuous generator matrix with 3 generators
-Gb = [1 0;0 1];              % Binary generator matrix with 2 generators
+Gb = [1 2;2 1];              % Binary generator matrix with 2 generators
 c = zeros(2,1);              % Center at the origin
 Ac = ones(1,3);              % Continuous constraint matrix with 1 constraint
 Ab = ones(1,2);              % Binary constraint matrix with 1 constraint
@@ -81,3 +81,66 @@ H = hybZono(Gc,Gb,c,Ac,Ab,b) % Creates a hybrid zonotope
 </table>
 
 Note that ```nGc``` and ```nGb``` properties denote the number of continuous and binary factors for the [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono) class corresponding to the continuous and binary generator and constraint matrices, ```Gc```, ```Gb```, ```Ac```, and ```Ab```.  Alternatively, for the [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono) class, ```nG``` is used to denote the number of (continuous) factors corresponding to the generator and constraint matrices ```G``` and ```A```.
+
+# Set Operations
+
+The [abstractZono](https://github.com/ESCL-at-UTD/zonoLAB/tree/main/%40abstractZono) class is an abstract superclass for [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono), [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono), and [zono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40zono) that enables many operations to be performed regardless of the type of zonotopic set. Here are some examples of how to compute linear mappings, Minkowski sums, and generalized intersections based on the sets defined above.
+
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> MATLAB code </th>
+      <th width="500px"> Resulting output </th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+Linear mapping of a zonotope from 2D to 3D using overloaded ```*``` (```mtimes```) operator:
+
+```matlab
+M = [1 0;0 1;1 1];  % 3x2 matrix
+Zm = M*Z            % Linear mapping
+```
+</td>
+<td>
+
+![mtimes](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/dev/figures/Tutorial_mtimes.png)
+
+</td>
+</tr>
+<tr>
+<td>
+
+Minkowski sum of a zonotope and constrained zonotope using overloaded ```+``` (```plus```) operator:
+
+```matlab
+ZC = Z + C   % Minkowski sum
+```
+
+</td>
+<td>
+
+![plus](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/dev/figures/Tutorial_plus.png)
+
+</td>
+</tr>
+<tr>
+<td>
+
+Intersection of a hybrid zonotope and a constrained zonotope using the overloaded ```&``` (```and```) operator:
+
+```matlab
+HC = H & C   % Intersection
+```
+
+</td>
+<td>
+
+![and](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/dev/figures/Tutorial_and.png)
+
+</td>
+</tr>
+  </tbody>
+</table>
