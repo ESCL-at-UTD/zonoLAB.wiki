@@ -71,7 +71,7 @@ The zonoLab toolbox is distributed under the [GNU General Public License (GPL)](
 
 # Cite
 
-Please cite the following publication if you publish work based on the zonoLab toolbox:
+Please cite the following publication if you publish work based on the zonoLAB toolbox:
 
 * Justin P. Koeln, Trevor J. Bird, Jacob Siefert, Justin Ruths, Herschel C. Pangborn, Neera Jain, [zonoLAB: A MATLAB toolbox for set-based control systems analysis using hybrid zonotopes](https://arxiv.org/abs/2310.15426), arXiv.2310.15426v2, 2024.
 
