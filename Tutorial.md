@@ -144,3 +144,61 @@ HC = H & C   % Intersection
 </tr>
   </tbody>
 </table>
+
+# Plotting
+
+Plotting in 2D and 3D for [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono), [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono), and [zono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40zono) objects is based on identifying the vertices and faces needed to use the ```patch``` function in MATLAB. Here are two examples of how to plot sets.
+
+<table>
+  <thead>
+    <tr>
+      <th width="500px"> MATLAB code </th>
+      <th width="500px"> Resulting output </th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr width="600px">
+      <td>
+
+Plot a random zonotope in 3D as transparent blue and output vertex and face information:
+
+```matlab
+seed = 2;
+n = 3;
+nG = 3;
+Zr = randomSet(seed,'zono',n,nG);
+figure;
+[v,f] = plot(Zr,'b',0.1)
+```
+</td>
+<td>
+
+![mtimes](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/dev/figures/Tutorial_plotting_zono.png)
+
+</td>
+</tr>
+<tr>
+<td>
+
+Plot a hybrid zonotope with custom options:
+
+```matlab
+optsPlot = plotOptions;
+optsPlot.FaceColor = 'r';
+optsPlot.FaceAlpha = 0.5;
+optsPlot.LineWidth = 3;
+figure; 
+plot(H,optsPlot)
+```
+
+</td>
+<td>
+
+![plus](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/dev/figures/Tutorial_plot_hybzono.png)
+
+</td>
+</tr>
+  </tbody>
+</table>
+
+Note that the output ```v``` contains the vertices of the set where each row corresponds to a vertex and each column corresponds to a dimension. Currently, there is no effort to identify and remove duplicate vertices so some points may be repeated (like in the example above). The output ```f``` contains the faces of the set where the indices stored in i<sup>th</sup> row of ```f``` denote the rows of the  ```v``` matrix for each vertex in the i<sup>th</sup> face. For [hybZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40hybZono) and [conZono](https://github.com/ESCL-at-UTD/zonoLab/tree/main/%40conZono) objects, different faces may contain different numbers of vertices, in which case the rows of ```f``` are padded with ```NaN```.
