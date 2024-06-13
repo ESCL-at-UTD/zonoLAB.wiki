@@ -9,11 +9,11 @@ The [exampleReluNN.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/examples/
 <table>
   <tbody>
   <tr>
-      <td width="800px"> 
+      <td width="600px"> 
 
 The [exampleDoubleIntegrator.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/examples/MPC/exampleDoubleIntegrator.m) example demonstrates how the explicit feedback control policy for Model Predictive Control (MPC) can be represented as a hybrid zonotope. For a double-integrator system with 2 states, 1 input, state and input constraints, LQR-based terminal constraint, and a prediction horizon of 5 steps, the resulting hybrid zonotope has 80 continuous factors, 18 binary factors, and 60 constraints. A key step in generating this hybrid zonotope is determining bounds on the dual variables of the MPC optimization problem. Computing these bounds is computationally expensive and is a limiting factor in the scalability of this approach. If estimates of these bounds are known, these estimates can be provided to avoid this computational expense. However, if the provided bounds are too small, the resulting hybrid zonotope may not accurately reflect the feasible domain of the original MPC problem. Once these bounds are known, the construction of the hybrid zonotope is performed in [mpQPMap](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/globalFunctions/mpQPMap.m) using purely algebraic methods including Cartesian productions, halfspace intersections, and projections. 
 </td>
-<td width="400px">
+<td width="600px">
 
 ![hybrid zonotope](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/dev/figures/Examples_MPC.png)
 
