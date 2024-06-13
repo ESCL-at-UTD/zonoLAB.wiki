@@ -4,7 +4,7 @@ This tutorial provides an introduction to zonoLab including:
 * visualizing sets in 2D and 3D, and
 * advanced operations requiring optimization.
 
-The following examples provide code, which you can copy and run in MATLAB, along with images of the corresponding outputs and/or plots.
+The following examples provide code, which you can copy and run in MATLAB, along with images of the corresponding outputs and/or plots. Code for these examples is also provided in [Tutorial.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/examples/Tutorial.m).
 
 # Creating Sets
 
