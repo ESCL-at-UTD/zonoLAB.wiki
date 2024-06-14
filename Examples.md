@@ -23,6 +23,27 @@ The [exampleDoubleIntegrator.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main
 </table>
 
 
-# MLD Reachability
+# Hybrid System Reachability
+
+<table>
+  <tbody>
+  <tr>
+      <td width="600px"> 
+
+The [exampleTwoEquilibrium.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/examples/MLD_Reachability/exampleTwoEquilibrium.m) example demonstrates how hybrid zonotopes can be used to compute the reachable sets for a discrete-time Piece-Wise Affine (PWA) system using two different approaches. The first approach converts the PWA system into a Mixed Logical Dynamical (MLD) system (using [HYSDEL](https://www.uiam.sk/~kvasnica/hysdel3/)) and then uses the [stepMLD](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/%40abstractZono/stepMLD.m) function to compute the reachable sets. The second approach uses the notion of state-update sets, where the PWA dynamics mapping the states at time step $k$ to time step $k+1$ are represented as a hybrid zonotope, which is then used to forward propagate the reachable sets. While both approaches have merits, with application-dependent tradeoffs, the PWA approach is more direct, and does not require using HYSDEL, but results in a set-representation complexity that is slightly higher than that using the MLD approach for this equilibrium example. 
+</td>
+<td width="400px">
+
+![hybrid zonotope](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/dev/figures/Examples_MLD.png)
+
+</td>
+</tr>
+  </tbody>
+</table>
 
 # Nonlinear Reachability
+<!--
+The [exampleNonlinear.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/examples/Nonlinear_Reachability/exampleNonlinear.m) demonstrates how nonlinear functions and systems with nonlinear dynamics can be outer-approximated to conduct closed-loop reachability analysis. In this example, a discrete-time system with 2 states and 1 input is considered where the dynamics are nonlinear due to a $sin(x)$ function. 
+
+Note that this example
+-->
