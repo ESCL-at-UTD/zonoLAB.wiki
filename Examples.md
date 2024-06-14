@@ -43,7 +43,10 @@ The [exampleTwoEquilibrium.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/e
 
 # Nonlinear Reachability
 <!--
-The [exampleNonlinear.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/examples/Nonlinear_Reachability/exampleNonlinear.m) demonstrates how nonlinear functions and systems with nonlinear dynamics can be outer-approximated to conduct closed-loop reachability analysis. In this example, a discrete-time system with 2 states and 1 input is considered where the dynamics are nonlinear due to a $sin(x)$ function. 
+The [exampleNonlinear.m](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/examples/Nonlinear_Reachability/exampleNonlinear.m) demonstrates how nonlinear functions, and systems with nonlinear dynamics, can be outer-approximated to conduct closed-loop reachability analysis. In this example, a discrete-time system with 2 states and 1 input is considered, where the dynamics are nonlinear due to a $sin(x)$ function. The nonlinear system is in closed-loop with a saturated Linear Quadratic Regulator (LQR) control law
 
-Note that this example
+
+![hybrid zonotope](https://github.com/ESCL-at-UTD/zonoLAB/blob/main/dev/figures/Examples_nonlinear.png)
+
+Note that this example takes roughly 25 minutes to run, but 99% of this time is spent plotting the 15 reachable sets due to the large number of non-empty leaves. All other calculations are performed in around 15 seconds. 
 -->
