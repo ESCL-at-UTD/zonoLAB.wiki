@@ -1,3 +1,4 @@
-* [Tutorial](https://github.com/ESCL-at-UTD/zonoLAB/wiki)
+* [zonoLAB](https://github.com/ESCL-at-UTD/zonoLAB/wiki)
+* [Tutorial](https://github.com/ESCL-at-UTD/zonoLab/wiki/Tutorial)
 * [Functions](https://github.com/ESCL-at-UTD/zonoLab/wiki/Functions)
 * [Examples](https://github.com/ESCL-at-UTD/zonoLab/wiki/Examples)
