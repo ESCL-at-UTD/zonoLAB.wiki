@@ -70,7 +70,7 @@ More information on the hybrid zonotopes and applications can be found in the fo
 
 * Jacob A. Siefert, Andrew F. Thompson, Jonah J. Glunt, Herschel C. Pangborn, [Set-Valued State Estimation for Nonlinear Systems Using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/10383789), IEEE Conference on Decision and Control, 2023.
 
-* Jacob A. Siefert, Trevor J. Bird, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Successor Sets of Discrete-time Nonlinear Systems Using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/10156300), American Control Conference, 2023.
+* Jacob A. Siefert, Trevor J. Bird, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Successor Sets of Discrete-time Nonlinear Systems Using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/10156300), American Control Conference, 2023. [Video](https://youtu.be/lbg5GVFrCZg)
 
 * Jacob A. Siefert, Trevor J. Bird, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Robust Successor and Precursor Sets of Hybrid Systems using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9815835), IEEE Control Systems Letters, 2022.
 
