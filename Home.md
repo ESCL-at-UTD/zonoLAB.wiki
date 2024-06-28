@@ -72,7 +72,7 @@ More information on the hybrid zonotopes and applications can be found in the fo
 
 * Jacob A. Siefert, Trevor J. Bird, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Successor Sets of Discrete-time Nonlinear Systems Using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/10156300), American Control Conference, 2023. ([Video](https://youtu.be/lbg5GVFrCZg))
 
-* Jacob A. Siefert, Trevor J. Bird, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Robust Successor and Precursor Sets of Hybrid Systems using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9815835), IEEE Control Systems Letters, 2022.
+* Jacob A. Siefert, Trevor J. Bird, Justin P. Koeln, Neera Jain, Herschel C. Pangborn, [Robust Successor and Precursor Sets of Hybrid Systems using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9815835), IEEE Control Systems Letters, 2022. ([Video](https://youtu.be/RdaEMAYOjpQ))
 
 * Trevor J. Bird, Neera Jain, Herschel C. Pangborn, Justin P. Koeln, [Set-Based Reachability and the Explicit Solution of Linear MPC using Hybrid Zonotopes](https://ieeexplore.ieee.org/abstract/document/9867853), American Control Conference, 2022.
 
